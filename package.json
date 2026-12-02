@@ -41,7 +41,7 @@
     "class-validator": "^0.15.1",
     "dotenv": "^17.4.2",
     "ioredis": "^5.10.1",
-    "joi": "^18.2.1",
+    "joi": "^18.3.2",
     "openid-client": "^6.8.4",
     "pg": "^8.20.0",
     "prisma": "^7.8.0",
@@ -90,5 +90,10 @@
     ],
     "coverageDirectory": "../coverage",
     "testEnvironment": "node"
+  },
+  "pnpm": {
+    "overrides": {
+      "express>proxy-addr": "2.0.8"
+    }
   }
 }
